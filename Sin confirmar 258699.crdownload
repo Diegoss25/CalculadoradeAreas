@@ -1,0 +1,4 @@
+base=12
+altura=35
+areaRectangulo=base*altura
+print (areaRectangulo)

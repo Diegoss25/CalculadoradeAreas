@@ -1,0 +1,4 @@
+base=12
+altura=15
+areaTriangulo=(base*altura)/2
+print(areaTriangulo)
